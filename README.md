@@ -1,9 +1,12 @@
+![image](https://github.com/sknief/sknief/blob/main/Screenshot%202026-04-13%20153718%20-%20Copy.png)
 
-# Hi, my name is Stella and sometimes I write decent code.
-I am a PhD student at the University of Queensland and am experienced with computer vision work, recreating biological systems in silico, statistical analysis and data management, data pipelines, and very basic full stack web development.
+# Hi, I'm Dr. Stella Knief and I like fish, horror & computers. 
+I am a full-stack machine learning/AI engineer, postdoctoral researcher and data scientist working in aquaculture & veterinary science. I am experienced with computer vision work, recreating biological systems in silico, statistical analysis, data management and pipelines, and very basic full stack web development.
+
+> I also have a very fun and sexy [portfolio website](https://www.knief.codes/) you should explore. The Projects tab is continuously updated. 
 
 
-
+ 
 ----
 
 <!--- ![shields.io](https://img.shields.io/badge/Fuck%20it-It%20works-blue?style=for-the-badge&logo=appveyor?logoWidth=360)  [![forthebadge](https://forthebadge.com/images/badges/made-with-out-pants.svg)](https://forthebadge.com) 
