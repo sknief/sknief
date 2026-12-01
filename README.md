@@ -3,7 +3,7 @@
 # Hi, I'm Dr. Stella Knief and I like fish, horror & computers. 
 I am a full-stack machine learning/AI engineer, postdoctoral researcher and data scientist working in aquaculture & veterinary science. I am experienced with computer vision work, recreating biological systems in silico, statistical analysis, data management and pipelines, and very basic full stack web development.
 
-> I also have a very fun and sexy [portfolio website](https://www.knief.codes/) you should explore. The Projects tab is continuously updated. 
+> I also have a very fun and sexy [portfolio website](https://www.knief.codes/) you should explore. Most projects I work on have to remain private repositories, but you can follow my work or research through my website instead. The Projects tab is continuously updated. 
 
 
  
